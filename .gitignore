@@ -1,0 +1,25 @@
+﻿# Node / React
+node_modules/
+frontend/node_modules/
+frontend/node_modules/.cache/
+
+# Python
+backend/venv/
+**/__pycache__/
+*.pyc
+
+# Env / secrets
+*.env
+backend/env.*
+!backend/env.example
+
+# Data / large artifacts
+backend/data/*.db
+backend/data/*.npy
+backend/data/*.json
+backend/data/sentence_transformer_model/
+backend/data/**/model.safetensors
+
+# OS / editor
+.DS_Store
+Thumbs.db
